@@ -1,0 +1,21 @@
+src/
+  api/
+    client.js
+  theme/
+    theme.js
+  auth/
+    auth.js
+  components/
+    AuroraShell.jsx
+    ProtectedRoute.jsx
+    DocList.jsx
+    UploadDialog.jsx
+    ChatPanel.jsx
+    SourcesDrawer.jsx
+  pages/
+    Login.jsx
+    Workspace.jsx
+    Admin.jsx
+  App.jsx
+  main.jsx
+  index.css
